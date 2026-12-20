@@ -153,6 +153,8 @@ class ChunkMaterialCountCell extends React.Component {
       "夢箱金",
       "夢箱銀",
       "夢箱銅",
+      // クリスマス 2026
+      "Wくつした",
     ]
   }
 
